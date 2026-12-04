@@ -1,0 +1,4 @@
+# Running over physics
+CarPedImpact         = -0.10     # (-0.5)  Impact force on cars in normal pedestrians. (Remember never to use "-1.0" as MixSets will treat it as "disabled").
+BikePedImpact        = -0.28     # (-0.75) Impact force on bikes in normal pedestrians.
+VehPedImpactUpForce  = -0.05     # (0.25)  Force to lift the front of the vehicle. It is multiplied by the forces above. Note that negative values will go down instead of up.
